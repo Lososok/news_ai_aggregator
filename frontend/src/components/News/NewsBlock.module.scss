@@ -1,0 +1,118 @@
+.container {
+  margin-bottom: 10px !important;
+}
+
+.card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%) !important;
+  border: 1px solid #e9ecef !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.3s ease !important;
+  min-height: 220px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+}
+
+.header {
+  justify-content: space-between !important;
+  align-items: flex-start !important;
+  flex-wrap: nowrap !important;
+  margin-bottom: 12px !important; 
+}
+
+.title {
+  font-size: 1.4rem !important;
+  font-weight: 700 !important;
+  color: #1a365d !important;
+  line-height: 1.3 !important;
+  margin-bottom: 8px !important; 
+  flex: 1 !important;
+  margin-right: 12px !important; 
+}
+
+.description {
+  color: #495057 !important;
+  font-size: 1rem !important;
+  line-height: 1.6 !important;
+  margin: 12px 0 !important; 
+  flex-grow: 1 !important;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 3 !important; 
+  -webkit-box-orient: vertical !important;
+  overflow: hidden !important;
+}
+
+.category {
+  background: #3b76d9 !important;
+  color: white !important;
+  font-weight: 500 !important;
+  font-size: 12px !important;
+  padding: 6px 12px !important;
+  border: none !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+  flex-shrink: 0 !important;
+  align-self: flex-start !important; 
+}
+
+.source {
+  background: #dbeafe !important;
+  color: #1a365d !important;
+  font-weight: 500 !important;
+  font-size: 0.75rem !important;
+  padding: 4px 10px !important;
+  border: none !important;
+}
+
+.date {
+  color: #868e96 !important;
+  font-size: 0.85rem !important;
+  font-weight: 500 !important;
+}
+
+.sourceGroup {
+  gap: 8px !important;
+}
+
+.footer {
+  margin-top: 15px !important; 
+  padding-top: 15px !important;
+  border-top: 1px solid #e9ecef !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+}
+
+.readButton {
+  margin-top: 16px !important;
+  background: #dbeafe !important; 
+  color: #1e40af !important; 
+  border: none !important;
+  font-weight: 500 !important; 
+  font-size: 0.9rem !important; 
+  padding: 8px 16px !important;
+  border-radius: 6px !important;
+  transition: all 0.3s ease !important;
+
+  &:hover {
+    background: #bfdbfe !important; 
+    color: #1e40af !important;
+    box-shadow: 0 2px 8px rgba(59, 118, 217, 0.2) !important;
+  }
+
+  &:active {
+    background: #93c5fd !important; 
+  }
+}
+@keyframes glow {
+  0% {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+  }
+  50% {
+    box-shadow: 0 4px 20px rgba(74, 107, 255, 0.3) !important;
+  }
+  100% {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+  }
+}
+
+

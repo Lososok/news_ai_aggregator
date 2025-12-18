@@ -1,0 +1,90 @@
+.header {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  height: 70px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100vw;
+  left: 0;
+}
+
+.headerContainer {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px !important;
+  padding: 0 15px !important;
+}
+
+.logoText {
+  background: linear-gradient(135deg, #3182ce 0%, #63b3ed 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  font-size: 20px !important;
+  user-select: none;
+}
+
+.telegramButton {
+  font-weight: 600;
+  transition: all 0.3s ease;
+  width: 200px !important;
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 136, 204, 0.3);
+  }
+}
+.logo {
+  gap: 5px !important;
+}
+.authButton {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  width: 200px !important;
+  &:hover {
+    box-shadow: 0 4px 8px rgba(44, 90, 160, 0.2);
+  }
+}
+
+.menuDropdown {
+  background: #2d2d2d;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+.menuLabel {
+  color: #a0a0a0;
+  font-weight: 500;
+}
+
+.menuItem {
+  transition: all 0.2s ease;
+}
+.username {
+  color: #64748b !important;
+  &:hover {
+    background-color: white !important;
+    cursor: default;
+  }
+}
+.logout {
+  color: #fa5252 !important;
+  &:hover {
+    background-color: #fa5252;
+    color: white !important;
+  }
+}
+.botButton {
+  font-weight: 600;
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 136, 204, 0.2);
+  }
+}
